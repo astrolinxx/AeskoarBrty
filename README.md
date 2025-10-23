@@ -6,7 +6,7 @@ This repository hosts the official builds for the AstroBakery POS application.
 
 ## Downloads
 
-You can download the latest version of the application from the [**Releases Page**](https://github.com/tech-console/AeskoarBrty/releases)
+You can download the latest version of the application from the [**Releases Page**](https://github.com/astrolinxx/AeskoarBrty/releases)
 
 ## Installation
 
